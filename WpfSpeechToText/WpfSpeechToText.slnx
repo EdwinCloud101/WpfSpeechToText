@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WpfSpeechToText.csproj" />
+  <Project Path="..\WpfSpeechToText.Tests\WpfSpeechToText.Tests.csproj" />
+</Solution>

@@ -1,0 +1,6 @@
+<UserControl x:Class="WpfSpeechToText.Controls.AudioVisualizerControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="160">
+    <Canvas x:Name="VisualizerCanvas" />
+</UserControl>
